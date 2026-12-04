@@ -1,5 +1,6 @@
 ---
 name: sharoushi-library
+license: MIT
 compatibility: Claude Code か Codex で使う。インターネットへの接続と curl が要る。python3 があるとよい（法令の JSON を読みやすく直す）。pdftotext は無くてもよい。足りない道具は、本人の了解を取ってから入れる。
 metadata:
   author: setoyama60jp

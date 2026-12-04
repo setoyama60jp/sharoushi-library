@@ -45,3 +45,7 @@ https://github.com/setoyama60jp/sharoushi-library のスキルを入れてくだ
 ## 消すとき
 
 置き場所のフォルダ（`sharoushi-library`）を消せば、スキルは消えます。作った資料室はそのまま残り、資料室のフォルダでAIに質問すれば、これまでどおり答えてくれます。
+
+## ライセンス
+
+MIT です。直して配ってかまいません。
