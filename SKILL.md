@@ -56,15 +56,16 @@ description: 社労士試験の受験生のために、公式の資料（試験�
 
 資料は「情報源」ごとに集めます。情報源ごとに、どこから、どう取り、どう保存し、どう更新し、答えるときに何を添えるかを、決まった書式の定義ファイルに書いてあります。
 
-| 情報源 | 定義 | 公式 |
+| 情報源 | 定義 | 足した人 |
 |---|---|---|
-| 過去問 | [references/sources/過去問.md](references/sources/過去問.md) | はい |
-| 法令 | [references/sources/法令.md](references/sources/法令.md) | はい |
-| 通達 | [references/sources/通達.md](references/sources/通達.md) | はい |
-| 白書と統計 | [references/sources/白書と統計.md](references/sources/白書と統計.md) | はい |
-| 本人が足したもの | 資料室の `情報源/` の中 | いいえ |
+| 過去問 | [references/sources/過去問.md](references/sources/過去問.md) | スキル |
+| 法令 | [references/sources/法令.md](references/sources/法令.md) | スキル |
+| 通達 | [references/sources/通達.md](references/sources/通達.md) | スキル |
+| 白書と統計 | [references/sources/白書と統計.md](references/sources/白書と統計.md) | スキル |
+| 本人が足したもの | 資料室の `情報源/` の中 | 本人 |
 
-- このスキルに入っているのは、公式の4つだけです
+- このスキルに入っているのは、公式の4つだけです。どれも国や試験センターが公表している資料です
+- 「足した人」は、その情報源を誰が選んだかを表します。資料の信用の度合いではありません。本人が足した情報源にも、国の機関のサイトなど信用できるものがあります
 - 本人が足した情報源は、資料室の `情報源/` にあります。作業の前に `情報源/` を見て、定義があればそれに沿ってください
 
 ## 資料室の形
